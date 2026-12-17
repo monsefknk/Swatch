@@ -15,7 +15,7 @@ That's [the example image](examples/sunset.png) in this repo. It's made of five 
 
 ## Features
 
-- **Colours that are really in the image.** Swatch finds more clusters than you asked for, joins near-duplicates, and keeps the most common. Asking for three colours never blends red and yellow into an orange that isn't there.
+- **Colours that are really in the image.** Swatch finds more clusters than you asked for, joins near-duplicates, and keeps the most common. Ask a five-colour image for three colours and you get three of its five, not blends of them, such as an orange made from red and yellow.
 - **Shares:** how much of the image each colour covers. Slivers under 0.5%, such as anti-aliased edges, are left out.
 - **Perceptual:** clustering happens in CIE Lab, so colours that look alike are grouped together.
 - **Reproducible:** a fixed seed means the same image always gives the same palette.
@@ -54,7 +54,7 @@ swatch icon.png --swift          # extension Color { static let swatch1 = Color(
 swatch image.jpg --json          # hex, red, green, blue and share
 ```
 
-The colour blocks need a terminal with 24-bit colour, such as Terminal, iTerm2, Ghostty or the VS Code terminal. `--no-color` leaves them out.
+The colour blocks use 24-bit colour, which most current terminals show, among them iTerm2, Ghostty, WezTerm and the VS Code terminal. If yours shows them in the wrong colours, `--no-color` leaves them out; the hex codes are always exact.
 
 ## How it works
 
