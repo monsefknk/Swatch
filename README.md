@@ -54,7 +54,7 @@ swatch icon.png --swift          # extension Color { static let swatch1 = Color(
 swatch image.jpg --json          # hex, red, green, blue and share
 ```
 
-The colour blocks use 24-bit colour, which most current terminals show, among them iTerm2, Ghostty, WezTerm and the VS Code terminal. If yours shows them in the wrong colours, `--no-color` leaves them out; the hex codes are always exact.
+The colour blocks use 24-bit colour, which most current terminals show, among them iTerm2, Ghostty, WezTerm and the VS Code terminal. If yours shows them in the wrong colours, `--no-color` leaves them out. The hex codes are the same in every terminal.
 
 ## How it works
 
